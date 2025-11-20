@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="KT_2025_Oct_Nhom06(failed)">
+    <classes>
+      <class name="Testcases.Railway.LoginTest">
+        <methods>
+          <include name="tearDownReport"/>
+          <include name="setupReport"/>
+          <include name="afterMethod"/>
+          <include name="beforeMethod"/>
+          <include name="TC07"/>
+        </methods>
+      </class> <!-- Testcases.Railway.LoginTest -->
+    </classes>
+  </test> <!-- KT_2025_Oct_Nhom06(failed) -->
+</suite> <!-- Failed suite [Default Suite] -->
